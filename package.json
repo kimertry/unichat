@@ -1,0 +1,27 @@
+{
+  "name": "unichat",
+  "version": "1.0.0",
+  "description": "跨平台聊天应用",
+  "main": "main.js",
+  "scripts": {
+    "dev:h5": "uni --platform h5",
+    "dev:app-plus": "uni --platform app-plus --mode dev",
+    "build:h5": "uni build --platform h5",
+    "build:app-plus": "uni build --platform app-plus"
+  },
+  "dependencies": {
+    "vue": "^3.4.0",
+    "vuex": "^4.1.0"
+  },
+  "devDependencies": {
+    "@dcloudio/uni-app": "3.0.0-3090920231215001",
+    "@dcloudio/uni-components": "3.0.0-3090920231215001",
+    "@dcloudio/uni-helper-json": "^1.0.13",
+    "@dcloudio/uni-mp-alipay": "3.0.0-3090920231215001",
+    "@dcloudio/uni-mp-weixin": "3.0.0-3090920231215001",
+    "@dcloudio/uni-app-plus": "3.0.0-3090920231215001",
+    "@dcloudio/vite-plugin-uni": "^5.0.0",
+    "@dcloudio/types": "^3.4.0",
+    "sass": "^1.69.0"
+  }
+}

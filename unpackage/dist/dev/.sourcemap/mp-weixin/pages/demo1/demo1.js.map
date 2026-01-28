@@ -1,0 +1,1 @@
+{"version":3,"file":"demo1.js","sources":["../../HBuilderX/plugins/uniapp-cli-vite/uniPage:/cGFnZXMvZGVtbzEvZGVtbzEudnVl"],"sourcesContent":["import MiniProgramPage from 'F:/vscode folder/unichat/pages/demo1/demo1.vue'\nwx.createPage(MiniProgramPage)"],"names":[],"mappings":";;;;;;;AACA,GAAG,WAAW,eAAe;"}
